@@ -1,12 +1,12 @@
-# CivicShield 2.0 — Open-Source Intelligence Platform
+# CivicShield — Open-Source Intelligence Platform
 
 A local-first public-interest research tool. It searches selected public sources, records evidence links, coordinates nine specialist analysis workspaces, and generates a consolidated HTML/PDF report.
 
 ## Windows quick start
 1. Extract the ZIP.
-2. Open the extracted `CIVICSHIELD_2.0` folder.
+2. Open the extracted `CIVICSHIELD` folder.
 3. Double-click `run_windows.bat`.
-4. Wait for dependencies to install, then use http://127.0.0.1:8000.
+4. Wait for dependencies to install, then use https://civicshieldd.vercel.app/.
 
 Python 3.10+ and internet access are required for first-time dependency installation and online collection. The app runs locally on your machine.
 
