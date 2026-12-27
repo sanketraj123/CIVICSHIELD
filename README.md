@@ -10,7 +10,7 @@ An AI-powered multi-agent intelligence platform designed to help authorised Defe
 
 <br>
 
-<a href="https://civicshieldd.vercel.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20WATCH%20PROJECT%20DEMO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Project Demo"></a>
+<a href="https://youtu.be/FZPP8sCFEcQ"><img src="https://img.shields.io/badge/%E2%96%B6%20WATCH%20PROJECT%20DEMO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Project Demo"></a>
 <br>
 <a href="https://civicshieldd.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20LIVE%20DEPLOYMENT-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Deployment"></a>
 
@@ -68,7 +68,7 @@ Sources may be unavailable, rate-limited, incomplete, or change response formats
 1. Clone or extract the `CIVICSHIELD` repository folder.
 2. Double-click `run_windows.bat` (or run `.\run_windows.ps1`).
 3. Wait for dependencies in `requirements.txt` to install.
-4. Open http://127.0.0.1:8000 (or visit the live deployment at https://civicshieldd.vercel.app/).
+4. Open https://civicshieldd.vercel.app/.
 
 Python 3.10+ and internet access are required for dependency installation and public-source queries.
 
