@@ -1,51 +1,96 @@
-# CivicShield — Open-Source Intelligence Platform
+<div align="center">
 
-A local-first public-interest research tool. It searches selected public sources, records evidence links, coordinates nine specialist analysis workspaces, and generates a consolidated HTML/PDF report.
+# 🛡️ CIVICSHIELD AI
 
-## Windows quick start
-1. Extract the ZIP.
-2. Open the extracted `CIVICSHIELD` folder.
-3. Double-click `run_windows.bat`.
-4. Wait for dependencies to install, then use https://civicshieldd.vercel.app/.
+### AGENTIC STRATEGIC INTELLIGENCE & SITUATIONAL AWARENESS SYSTEM
 
-Python 3.10+ and internet access are required for first-time dependency installation and online collection. The app runs locally on your machine.
+**From Scattered Information to Structured Intelligence.**
 
-## Sources
-- GDELT DOC API: public news article discovery.
-- Google News RSS: public news search results.
-- Wikimedia Commons API: openly indexed media records and thumbnails.
+An AI-powered multi-agent intelligence platform designed to help authorised Defence and Government Authorities understand developing regional situations through information collection, investigation, evidence analysis and strategic assessment.
 
-Sources may be unavailable, rate-limited, incomplete, or change their response formats. Failures are shown in the report. The app does not crawl arbitrary websites or bypass access controls. YouTube/video metadata integration is not enabled in this release; it does not claim to analyse online videos.
+<br>
 
-## Local AI
-Ollama is optional. If it is running at `http://127.0.0.1:11434` with a model installed, CivicShield uses the first installed model for a cautious summary. Without Ollama, the report still completes with a transparent notice. Install Ollama separately and choose a model that fits your computer's RAM; no paid key is required.
+<a href="https://civicshieldd.vercel.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20WATCH%20PROJECT%20DEMO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Project Demo"></a>
+<br>
+<a href="https://civicshieldd.vercel.app/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20LIVE%20DEPLOYMENT-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Deployment"></a>
 
-## What the nine workspaces do
-1. Open-Source Discovery — fetches news and public media metadata.
-2. Source Verification — checks links and provider/source metadata; does not certify truth.
-3. Visual Evidence Review — displays accessible Wikimedia media metadata and thumbnails.
-4. Media Forensics — currently reports forensic capability limitations; it does not issue deepfake verdicts.
-5. Event Correlation — identifies repeated terms as leads, not proof of a shared event.
-6. Geospatial Context — records the supplied location context; does not geolocate people.
-7. Context & Contradiction Review — flags duplicate titles and review cautions.
-8. Historical Context — searches this installation's prior investigations.
-9. Independent Evidence Auditor — audits evidence counts, URLs, collection errors and limitations.
+<br><br>
 
-The agent workspaces are separate, visible processing stages, not nine independent LLMs. Only the optional summary uses a local LLM in this release. This is deliberate and disclosed.
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Architecture](https://img.shields.io/badge/Architecture-Multi--Agent-6D28D9?style=flat-square)
 
-## PDF reports
-After the investigation completes, choose **Export PDF Report**. PDF generation uses ReportLab.
+</div>
 
-## Tests
-Run:
+---
+
+## 🧠 1. What is CIVICSHIELD AI?
+
+**CivicShield AI** is a public-interest intelligence and situational awareness platform built on **FastAPI**, **SQLite**, and a modern **Obsidian Intelligence Console** frontend. It queries open public sources, organizes findings across nine specialist processing stages, correlates candidate event relationships, and produces structured HTML and PDF intelligence reports.
+
+- **Live Deployment:** https://civicshieldd.vercel.app/
+- **Local-First & Cloud-Ready:** Runs locally via `run_windows.bat` / `run_windows.ps1` (with optional local **Ollama** LLM summarization) and deploys cleanly to **Vercel** via `api/index.py` and `vercel.json`.
+
+---
+
+## 🤖 2. Nine Specialist Workspaces
+
+| # | Workspace | Role |
+|---|---|---|
+| 1 | **Open-Source Discovery** | Fetches public news articles and openly indexed media metadata. |
+| 2 | **Source Verification** | Checks link presence and provider/source metadata (does not certify publisher truth). |
+| 3 | **Visual Evidence Review** | Displays accessible Wikimedia Commons media metadata and thumbnails. |
+| 4 | **Media Forensics** | Reports current forensic capability boundaries; does not generate deepfake verdicts. |
+| 5 | **Event Correlation** | Identifies repeated terms and candidate overlap links as discovery leads. |
+| 6 | **Geospatial Context** | Records location context and named place mentions without person tracking. |
+| 7 | **Context & Contradiction Review** | Flags duplicate headlines and review cautions for human verification. |
+| 8 | **Historical Context** | Searches prior investigations stored in the local SQLite archive. |
+| 9 | **Independent Evidence Auditor** | Audits evidence counts, URLs, collection errors, and confidence limitations. |
+
+> **Transparency note:** The nine workspaces are separate, visible processing stages rather than nine independent LLMs. When running locally with Ollama at `http://127.0.0.1:11434`, the first installed model is used optionally for the executive summary; without Ollama, reports still complete with a transparent notice.
+
+---
+
+## 🌐 3. Public Sources
+
+- **GDELT DOC API** — public news article discovery.
+- **Google News RSS** — public news search results.
+- **Wikimedia Commons API** — openly indexed media records and thumbnails.
+
+Sources may be unavailable, rate-limited, incomplete, or change response formats. Collection errors are transparently recorded in the final report.
+
+---
+
+## 🚀 4. Windows Quick Start
+
+1. Clone or extract the `CIVICSHIELD` repository folder.
+2. Double-click `run_windows.bat` (or run `.\run_windows.ps1`).
+3. Wait for dependencies in `requirements.txt` to install.
+4. Open http://127.0.0.1:8000 (or visit the live deployment at https://civicshieldd.vercel.app/).
+
+Python 3.10+ and internet access are required for dependency installation and public-source queries.
+
+---
+
+## 📄 5. PDF Reports & Tests
+
+### PDF Export
+After an investigation finishes, click **Export PDF Report** to generate a formatted report with charts and an evidence register using **ReportLab**.
+
+### Running Tests
 ```powershell
 .\.venv\Scripts\Activate.ps1
 python -m unittest discover -s tests -v
 ```
 
-## Safety and limitations
-- Public information only; no account intrusion, paywall bypass, private-media access, individual tracking, profiling, or threat prediction.
-- Media search is currently Wikimedia Commons only. A retrieved thumbnail is not a forensic authenticity assessment.
+---
+
+## 🛡️ 6. Safety & Limitations
+
+- Public information only — no account intrusion, paywall bypass, private-media access, individual tracking, profiling, or threat prediction.
+- Media search is currently Wikimedia Commons metadata only; thumbnails are not forensic authenticity assessments.
 - No deepfake classifier or video-frame analysis is included in this release.
-- A source link does not prove the linked claim. Human verification is essential.
-- Keep the app bound to 127.0.0.1; do not expose it publicly without adding authentication and security controls.
+- A retrieved source link does not prove the linked claim — independent human verification is required.
+- When running locally, keep the server bound to `127.0.0.1` unless authentication and security controls are added.
